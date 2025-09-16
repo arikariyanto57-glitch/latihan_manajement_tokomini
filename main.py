@@ -4,6 +4,7 @@ import diskon
 import utils
 import laporan
 
+
 utils.garis()
 print("🛒 Selamat datang di", data.nama_toko)
 print("Alamat :", data.alamat_toko)
